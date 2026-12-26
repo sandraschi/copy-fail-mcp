@@ -1,11 +1,11 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
-import { AppLayout } from "@/components/layout/app-layout";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { ErrorBoundary } from "@/common/error-boundary";
-import { Targets } from "@/pages/targets";
-import { TestRunner } from "@/pages/dashboard";
-import { History } from "@/pages/history";
-import { Help } from "@/pages/help";
+import { AppLayout } from "@/components/layout/app-layout";
 import { About } from "@/pages/about";
+import { TestRunner } from "@/pages/dashboard";
+import { Help } from "@/pages/help";
+import { History } from "@/pages/history";
+import { Targets } from "@/pages/targets";
 
 export default function App() {
   return (

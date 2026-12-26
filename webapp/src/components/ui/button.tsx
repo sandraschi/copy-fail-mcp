@@ -1,7 +1,17 @@
-import { cn } from "@/common/utils";
 import { Slot } from "@radix-ui/react-slot";
+import { cn } from "@/common/utils";
 
-export function Button({ className, variant = "default", size = "default", asChild = false, ...props }: React.ButtonHTMLAttributes<HTMLButtonElement> & { variant?: "default" | "destructive" | "outline" | "ghost"; size?: "default" | "sm" | "lg" | "icon"; asChild?: boolean }) {
+export function Button({
+  className,
+  variant = "default",
+  size = "default",
+  asChild = false,
+  ...props
+}: React.ButtonHTMLAttributes<HTMLButtonElement> & {
+  variant?: "default" | "destructive" | "outline" | "ghost";
+  size?: "default" | "sm" | "lg" | "icon";
+  asChild?: boolean;
+}) {
   const Comp = asChild ? Slot : "button";
   return (
     <Comp
@@ -15,7 +25,7 @@ export function Button({ className, variant = "default", size = "default", asChi
         size === "sm" && "h-8 px-3 text-xs",
         size === "lg" && "h-10 px-8",
         size === "icon" && "h-9 w-9",
-        className
+        className,
       )}
       {...props}
     />

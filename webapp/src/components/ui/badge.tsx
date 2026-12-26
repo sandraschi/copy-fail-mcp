@@ -1,6 +1,10 @@
 import { cn } from "@/common/utils";
 
-export function Badge({ className, variant = "default", ...props }: React.HTMLAttributes<HTMLSpanElement> & { variant?: "default" | "destructive" | "outline" | "secondary" }) {
+export function Badge({
+  className,
+  variant = "default",
+  ...props
+}: React.HTMLAttributes<HTMLSpanElement> & { variant?: "default" | "destructive" | "outline" | "secondary" }) {
   return (
     <span
       className={cn(
@@ -9,7 +13,7 @@ export function Badge({ className, variant = "default", ...props }: React.HTMLAt
         variant === "destructive" && "border-transparent bg-red-900/50 text-red-400",
         variant === "outline" && "border-slate-700 text-slate-400",
         variant === "secondary" && "border-transparent bg-slate-800 text-slate-300",
-        className
+        className,
       )}
       {...props}
     />

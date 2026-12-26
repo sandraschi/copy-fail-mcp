@@ -1,4 +1,4 @@
-import { FlaskConical, PanelLeftClose, PanelLeft } from "lucide-react";
+import { FlaskConical, PanelLeft, PanelLeftClose } from "lucide-react";
 import { PoisonBottle } from "@/common/poison-bottle";
 
 interface TopbarProps {
@@ -15,15 +15,10 @@ export function Topbar({ onToggle, collapsed }: TopbarProps) {
           onClick={onToggle}
           className="flex h-7 w-7 items-center justify-center rounded-md text-slate-500 hover:text-slate-300 hover:bg-slate-800 transition-colors"
         >
-          {collapsed ? (
-            <PanelLeft className="h-4 w-4" />
-          ) : (
-            <PanelLeftClose className="h-4 w-4" />
-          )}
+          {collapsed ? <PanelLeft className="h-4 w-4" /> : <PanelLeftClose className="h-4 w-4" />}
         </button>
         <h1 className="text-sm font-medium text-slate-400">
-          CVE-2026-31431 /{" "}
-          <span className="text-slate-100 font-mono">Copy Fail</span>
+          CVE-2026-31431 / <span className="text-slate-100 font-mono">Copy Fail</span>
         </h1>
       </div>
 
