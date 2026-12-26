@@ -88,8 +88,8 @@ export function About() {
           </CardHeader>
           <CardContent>
             <div className="space-y-0">
-              {timeline.map((t, i) => (
-                <div key={i} className="flex gap-3 py-2 border-b border-slate-800 last:border-0">
+              {timeline.map((t) => (
+                <div key={t.event} className="flex gap-3 py-2 border-b border-slate-800 last:border-0">
                   <span className="text-xs font-mono text-slate-500 w-24 shrink-0">{t.date}</span>
                   <span className="text-xs text-slate-300">{t.event}</span>
                 </div>

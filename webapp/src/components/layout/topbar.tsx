@@ -1,4 +1,4 @@
-import { FlaskConical, PanelLeft, PanelLeftClose } from "lucide-react";
+import { PanelLeft, PanelLeftClose } from "lucide-react";
 import { PoisonBottle } from "@/common/poison-bottle";
 
 interface TopbarProps {

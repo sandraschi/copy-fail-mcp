@@ -1,6 +1,6 @@
 export function PoisonBottle({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 100 100" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg aria-hidden="true" viewBox="0 0 100 100" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
       {/* Bottle body */}
       <path
         d="M35 30 L35 85 Q35 95 50 95 Q65 95 65 85 L65 30 Z"

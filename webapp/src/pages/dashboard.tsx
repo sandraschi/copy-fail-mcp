@@ -542,6 +542,7 @@ export function TestRunner() {
                         <div className="space-y-1">
                           {result.commands.map((cmd: string, i: number) => (
                             <pre
+                              // biome-ignore lint/suspicious/noArrayIndexKey: display-only list, items have no id and are never reordered.
                               key={i}
                               className="text-xs font-mono text-slate-300 p-2 rounded bg-black/50 border border-slate-800"
                             >

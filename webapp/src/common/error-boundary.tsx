@@ -41,6 +41,7 @@ export class ErrorBoundary extends Component<Props, State> {
             {this.state.error?.message || "Unknown error"}
           </p>
           <button
+            type="button"
             onClick={() => {
               this.setState({ hasError: false, error: null });
               window.location.href = "/";
