@@ -50,12 +50,20 @@ function parseSse(text: string): any {
     if (line.startsWith("data: ")) {
       const payload = line.slice(6).trim();
       if (payload) {
-        try { parsed = JSON.parse(payload); } catch { /* keep last valid */ }
+        try {
+          parsed = JSON.parse(payload);
+        } catch {
+          /* keep last valid */
+        }
       }
     }
   }
   if (parsed !== null) return parsed;
-  try { return JSON.parse(text); } catch { return null; }
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
 }
 
 export async function mcpRequest(method: string, params: unknown): Promise<any> {
@@ -81,7 +89,11 @@ export async function callTool(name: string, args: Record<string, unknown>): Pro
   const content: Array<{ type?: string; text?: string }> = result?.content ?? [];
   for (const block of content) {
     if (block && typeof block.text === "string") {
-      try { return JSON.parse(block.text); } catch { return block.text; }
+      try {
+        return JSON.parse(block.text);
+      } catch {
+        return block.text;
+      }
     }
   }
   return result;
